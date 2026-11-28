@@ -35,7 +35,7 @@ function Projects() {
             p="Site vitrine WordPress pour une entreprise de maçonnerie et gros œuvre à Bischwiller · Prestations, réalisations, demande de devis · SEO local · Site en production"
             />
 
-            <ProjectCard
+             <ProjectCard
             src={tontine}
             link='https://github.com/OkanGuc/Portfolio/releases/download/tontine-app-v1.0.0/TontineApp.apk'
             cta="Télécharger l'APK"
@@ -89,7 +89,7 @@ function Projects() {
               src={chezmire}
               link='https://chez-mire-bischwiller.fr/'
               h3='Chez MIRE'
-              p="Site vitrine WordPress pour une épicerie locale · SEO local, responsive, formation client"
+              p="Site vitrine WordPress pour une épicerie locale · SEO local, responsive"
             />
             <ProjectCard
               src={OGSite}
@@ -128,7 +128,7 @@ function Projects() {
             <ProjectCard
             src={jeudetir}
             link="https://jeu-de-tir-okan-guc.netlify.app/"
-            h3="Jeu de tir"
+            h3="Jeu de tir "
             p="Mini-jeu JavaScript avec cible mobile · Développé en vanilla JS"
             />
         </div>
