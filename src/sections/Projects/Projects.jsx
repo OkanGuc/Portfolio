@@ -82,7 +82,7 @@ function Projects() {
               src={chezmire}
               link='https://chez-mire-bischwiller.fr/'
               h3='Chez MIRE'
-              p="Site vitrine WordPress pour une épicerie locale · SEO local, responsive, formation client · Site actif et utilisé aujourd'hui"
+              p="Site vitrine WordPress pour une épicerie locale · SEO local, responsive, formation client"
             />
             <ProjectCard
               src={OGSite}
