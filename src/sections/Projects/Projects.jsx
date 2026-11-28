@@ -17,6 +17,7 @@ import icm from '../../assets/icm.jpg'
 import nordestbatiment from '../../assets/nordestbatiment.jpg'
 import carnetmuscu from '../../assets/carnetmuscu.jpg'
 import weddingthem from '../../assets/weddingthem.jpg'
+import tontine from '../../assets/tontine.jpg'
 function Projects() {
   return (
     <section id="projects" className="wrapper">
@@ -34,7 +35,13 @@ function Projects() {
             p="Site vitrine WordPress pour une entreprise de maçonnerie et gros œuvre à Bischwiller · Prestations, réalisations, demande de devis · SEO local · Site en production"
             />
 
-
+            <ProjectCard
+            src={tontine}
+            link='https://github.com/OkanGuc/Portfolio/releases/download/tontine-app-v1.0.0/TontineApp.apk'
+            cta="Télécharger l'APK"
+            h3='Tontine App'
+            p="Application mobile Android de gestion de tontines entre proches · Invitation par code, suivi des tours et des paiements, notifications · React Native, Expo, TypeScript, Firebase"
+            />
 
             <ProjectCard
             src={icm}
