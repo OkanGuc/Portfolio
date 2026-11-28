@@ -5,6 +5,8 @@
     justify-content: center;
     gap: 40px;
     min-height: calc(100dvh - var(--nav-height));
+    /* Le canvas 3D déborde du badge : pas de défilement horizontal */
+    overflow-x: clip;
     padding-top: 40px;
     padding-bottom: 40px;
     text-align: center;
@@ -32,7 +34,35 @@
         border-radius: 50%;
         border: 4px solid var(--surface);
         box-shadow: var(--shadow-lg), 0 0 0 1px var(--border);
+        transition: opacity 400ms ease;
     }
+
+    /* Canvas plus grand que le badge : laisse la place à l'inclinaison et à l'orbite */
+    :global(.avatar3d) {
+        position: absolute;
+        inset: -20%;
+        pointer-events: none;
+
+        canvas {
+            display: block;
+            width: 100%;
+            height: 100%;
+        }
+    }
+}
+
+.is3d {
+    cursor: pointer;
+    border-radius: 50%;
+
+    img {
+        opacity: 0;
+    }
+}
+
+.is3d:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 8px;
 }
 
 .info {
