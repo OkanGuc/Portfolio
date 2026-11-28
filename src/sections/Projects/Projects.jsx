@@ -34,21 +34,7 @@ function Projects() {
             p="Site vitrine WordPress pour une entreprise de maçonnerie et gros œuvre à Bischwiller · Prestations, réalisations, demande de devis · SEO local · Site en production"
             />
 
-            <ProjectCard
-            src={carnetmuscu}
-            link='https://muscutoji.netlify.app/#/seances'
-            h3='Carnet de muscu'
-            cta="Voir l'app"
-            p="Web app mobile (PWA) de suivi de musculation · Séances, minuteur de repos, records, courbes de progression · React, TypeScript, Three.js (haltère 3D animée) · Hors ligne avec IndexedDB"
-            />
 
-            <ProjectCard
-            src={weddingthem}
-            link='https://weddingthem.netlify.app/'
-            h3='Organisateur de mariage'
-            cta='Voir la maquette'
-            p="Maquette de site one-page pour une entreprise de décoration et d'organisation de mariage · Le visiteur choisit sa couleur et tout le site change de thème · React, Tailwind CSS, Three.js"
-            />
 
             <ProjectCard
             src={icm}
@@ -68,6 +54,22 @@ function Projects() {
             link='https://www.mc-batiment.fr/'
             h3='MC Bâtiment'
             p="Site vitrine WordPress sur thème sur-mesure pour une entreprise du bâtiment à Bitche · SEO local, galerie avant/après, actualités · Site en production"
+            />
+
+                        <ProjectCard
+            src={carnetmuscu}
+            link='https://muscutoji.netlify.app/#/seances'
+            h3='Carnet de muscu'
+            cta="Voir l'app"
+            p="Web app mobile (PWA) de suivi de musculation · Séances, minuteur de repos, records, courbes de progression · React, TypeScript, Three.js (haltère 3D animée) · Hors ligne avec IndexedDB"
+            />
+
+            <ProjectCard
+            src={weddingthem}
+            link='https://weddingthem.netlify.app/'
+            h3='Organisateur de mariage'
+            cta='Voir la maquette'
+            p="Maquette de site one-page pour une entreprise de décoration et d'organisation de mariage · Le visiteur choisit sa couleur et tout le site change de thème · React, Tailwind CSS, Three.js"
             />
 
             <ProjectCard
