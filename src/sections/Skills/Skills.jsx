@@ -9,10 +9,12 @@ function Skills() {
             <h2 className="sectionTitle">Skills</h2>
         </div>
         <div className={styles.grid}>
-            <SkillList title="Web" skills={['HTML', 'CSS', 'PHP', 'Laravel', 'JavaScript', 'React']} />
-            <SkillList title="Mobile & langages" skills={['React Native', 'Android', 'Java', 'Python', 'SQL']} />
+            <SkillList title="Front-end" skills={['HTML', 'CSS', 'JavaScript', 'TypeScript', 'React', 'Three.js', 'Tailwind CSS']} />
+            <SkillList title="Back-end & données" skills={['Node.js', 'Express', 'PHP', 'Laravel', 'MySQL', 'Firebase', 'Firestore']} />
+            <SkillList title="Mobile & langages" skills={['React Native', 'Expo', 'NativeWind', 'PWA', 'Android', 'Java', 'Python']} />
+            <SkillList title="CMS & SEO" skills={['WordPress', 'Elementor', 'Thèmes sur-mesure', 'SEO local']} />
             <SkillList title="IA & automatisation" skills={['API LLM', 'Prompt engineering', 'n8n', 'Claude Code']} />
-            <SkillList title="Outils" skills={['Redux', 'Git', 'Bootstrap']} />
+            <SkillList title="Outils" skills={['Git', 'Vite', 'Jest', 'Redux', 'Bootstrap', 'Netlify']} />
         </div>
     </section>
   );
