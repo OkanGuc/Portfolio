@@ -72,6 +72,36 @@
     min-width: 140px;
 }
 
+.submit:disabled {
+    opacity: 0.7;
+    cursor: wait;
+}
+
+.actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px 18px;
+}
+
+.status {
+    font-size: 14.5px;
+    color: var(--text-muted);
+}
+
+.error {
+    color: #c0392b;
+}
+
+/* Champ anti-spam : hors écran pour les humains, visible pour les robots */
+.honeypot {
+    position: absolute;
+    left: -9999px;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+}
+
 @media (width >= 640px) {
     .row {
         grid-template-columns: 1fr 1fr;
