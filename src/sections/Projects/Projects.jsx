@@ -94,7 +94,7 @@ function Projects() {
             <ProjectCard
               src={OGSite}
               link='https://okan-deneyim.site'
-              h3='OG Site'
+              h3='OG Site '
               p="Site personnel développé avec WordPress"
             />
             <ProjectCard 
